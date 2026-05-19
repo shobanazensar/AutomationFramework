@@ -1,5 +1,5 @@
 {
-  "name": "playwright-typescript-framework-1779173980710",
+  "name": "playwright-typescript-framework-1779171599600",
   "version": "1.0.0",
   "scripts": {
     "test": "playwright test",
